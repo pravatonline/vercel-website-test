@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrightPath Computer Training Center</title>
+<meta name="claude:search" content="A simple one-page website for a computer training center with sample course listings, batch timings and a student enquiry form. Visitors browse courses and fill in a form with name, phone, course and preferred batch. Clean blue and white look, responsive. Also called a training institute landing page.">
+<style>
+:root{--bg:#f7f9fc;--card:#fff;--ink:#16202e;--mute:#5b6778;--brand:#1f5eff;--brand-d:#1744c2;--line:#e1e6ef;--soft:#eaf0ff}
+@media(prefers-color-scheme:dark){:root{--bg:#0f141c;--card:#171e29;--ink:#e8edf5;--mute:#98a3b5;--brand:#6d97ff;--brand-d:#8fb0ff;--line:#2a3445;--soft:#1b2640}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.logo span{color:var(--brand)}
+nav a{color:var(--mute);text-decoration:none;margin-left:20px;font-size:15px}
+nav a:hover{color:var(--brand)}
+@media(max-width:560px){nav a:not(.cta){display:none}}
+.btn{display:inline-block;background:var(--brand);color:#fff;border:0;padding:12px 22px;border-radius:8px;font:600 16px system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--brand-d)}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+nav a.cta{background:var(--brand);color:#fff;padding:8px 16px;border-radius:8px;font-weight:600}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#top">Bright<span>Path</span> Computers</a>
+  <nav><a href="#courses">Courses</a><a href="#why">Why us</a><a href="#contact">Contact</a><a class="cta" href="#enquiry">Enquire</a></nav>
+</div></header>
+
+<style>
+.hero{padding:72px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:0 0 16px}
+.hero p{color:var(--mute);font-size:18px;margin:0 0 28px;max-width:30em}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.stat b{display:block;font-size:30px;color:var(--brand)}
+.stat span{color:var(--mute);font-size:14px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Learn computer skills that get you hired.</h1>
+    <p>Hands-on classes for school students, job seekers and working professionals. Small batches, friendly trainers, real practice on every topic.</p>
+    <div class="btns"><a class="btn" href="#enquiry">Enquire now</a><a class="btn ghost" href="#courses">View courses</a></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>6</b><span>Job-ready courses</span></div>
+    <div class="stat"><b>15</b><span>Students per batch, max</span></div>
+    <div class="stat"><b>1:1</b><span>Computer per student</span></div>
+    <div class="stat"><b>Free</b><span>Demo class</span></div>
+  </div>
+</div></section>
+
+<style>
+section.block{padding:56px 0}
+h2{font-size:28px;margin:0 0 8px}
+.sub{color:var(--mute);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.course{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.course h3{margin:0 0 6px;font-size:18px}
+.course p{margin:0 0 12px;color:var(--mute);font-size:15px}
+.tag{display:inline-block;background:var(--soft);color:var(--brand);font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+</style>
+<section class="block" id="courses"><div class="wrap">
+  <h2>Our courses</h2>
+  <p class="sub">Pick a course that fits your goal. Not sure? Ask us in the form below.</p>
+  <div class="grid">
+    <div class="course"><h3>Basic Computer Skills</h3><p>Windows, typing, internet, email and online safety. Perfect for beginners.</p><span class="tag">1 month</span></div>
+    <div class="course"><h3>MS Office Professional</h3><p>Word, Excel and PowerPoint for office work, with real-world assignments.</p><span class="tag">2 months</span></div>
+    <div class="course"><h3>Tally &amp; Accounting</h3><p>Accounting basics, GST and Tally Prime for accounts jobs.</p><span class="tag">3 months</span></div>
+    <div class="course"><h3>Web Design</h3><p>HTML, CSS and JavaScript. Build and publish your own websites.</p><span class="tag">3 months</span></div>
+    <div class="course"><h3>Python Programming</h3><p>Start coding with Python: logic, data handling and small projects.</p><span class="tag">3 months</span></div>
+    <div class="course"><h3>Graphic Design</h3><p>Photoshop and Canva for posters, social media and logos.</p><span class="tag">2 months</span></div>
+  </div>
+  <p class="note">Sample content: replace the course names, durations and details with your own.</p>
+</div></section>
+
+<style>
+.why{background:var(--card);border-block:1px solid var(--line)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.feat div{padding-left:14px;border-left:3px solid var(--brand)}
+.feat h3{margin:0 0 4px;font-size:17px}
+.feat p{margin:0;color:var(--mute);font-size:15px}
+</style>
+<section class="block why" id="why"><div class="wrap">
+  <h2>Why learn with us</h2>
+  <p class="sub">Simple, practical and supportive.</p>
+  <div class="feat">
+    <div><h3>Practical training</h3><p>Most of every class is spent on the computer, not just theory.</p></div>
+    <div><h3>Flexible batches</h3><p>Morning, afternoon, evening and weekend timings.</p></div>
+    <div><h3>Certificate</h3><p>Course completion certificate for every student.</p></div>
+    <div><h3>Placement help</h3><p>Resume building and interview practice.</p></div>
+  </div>
+</div></section>
+
+<style>
+.formcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;max-width:640px;margin:0 auto}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+.f{margin-bottom:16px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--bg);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brand);outline-offset:1px}
+textarea{min-height:90px;resize:vertical}
+.err{color:#d6342b;font-size:13px;margin-top:4px;display:none}
+.f.bad .err{display:block}
+.f.bad input,.f.bad select{border-color:#d6342b}
+#thanks{display:none;text-align:center}
+#thanks h3{margin:0 0 8px;font-size:22px}
+#summary{white-space:pre-wrap;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px;font-size:14px;margin:16px 0}
+.btns2{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+</style>
+<section class="block" id="enquiry"><div class="wrap">
+  <h2 style="text-align:center">Student enquiry form</h2>
+  <p class="sub" style="text-align:center">Fill in your details and we will call you back within one working day.</p>
+  <div class="formcard">
+    <form id="enq" novalidate>
+      <div class="row">
+        <div class="f"><label for="name">Student name *</label><input id="name" name="name" autocomplete="name"><div class="err">Please enter the name.</div></div>
+        <div class="f"><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"><div class="err">Enter a valid phone number.</div></div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><div class="err">Enter a valid email.</div></div>
+        <div class="f"><label for="qual">Qualification</label>
+          <select id="qual" name="qual"><option value="">Select</option><option>School student</option><option>College student</option><option>Graduate</option><option>Working professional</option><option>Other</option></select></div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="course">Course interested in *</label>
+          <select id="course" name="course"><option value="">Select a course</option><option>Basic Computer Skills</option><option>MS Office Professional</option><option>Tally &amp; Accounting</option><option>Web Design</option><option>Python Programming</option><option>Graphic Design</option><option>Not sure yet</option></select><div class="err">Please choose a course.</div></div>
+        <div class="f"><label for="batch">Preferred batch</label>
+          <select id="batch" name="batch"><option value="">Any time</option><option>Morning (8-11 AM)</option><option>Afternoon (12-3 PM)</option><option>Evening (5-8 PM)</option><option>Weekend</option></select></div>
+      </div>
+      <div class="f"><label for="msg">Message</label><textarea id="msg" name="msg" placeholder="Any questions or special requests?"></textarea></div>
+      <button class="btn" type="submit" style="width:100%">Submit enquiry</button>
+    </form>
+    <div id="thanks">
+      <h3>Thank you, <span id="tname"></span>!</h3>
+      <p id="tmsg" style="color:var(--mute);margin:0"></p>
+      <div id="summary"></div>
+      <div class="btns2"><button class="btn" id="copy" type="button">Copy details</button><button class="btn ghost" id="again" type="button">New enquiry</button></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+footer{background:#0f1a2e;color:#cdd6e6;padding:44px 0 28px}
+footer h3{color:#fff;margin:0 0 10px;font-size:17px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
+footer p{margin:0 0 6px;font-size:15px}
+footer .copy{border-top:1px solid #26344f;margin-top:28px;padding-top:16px;font-size:13px;color:#8fa0bd}
+</style>
+<footer id="contact"><div class="wrap">
+  <div class="cols">
+    <div><h3>BrightPath Computers</h3><p>Computer training for everyone.</p></div>
+    <div><h3>Visit us</h3><p>12, Main Road, Your City, 000000</p><p>(Sample address: replace with yours)</p></div>
+    <div><h3>Contact</h3><p>Phone: +91 00000 00000</p><p>Email: info@example.com</p></div>
+    <div><h3>Timings</h3><p>Mon - Sat: 8 AM - 8 PM</p><p>Sunday: Closed</p></div>
+  </div>
+  <div class="copy">&copy; 2026 BrightPath Computer Training Center. Sample name and details.</div>
+</div></footer>
+
+<script>
+(function(){
+  // To receive real enquiries, set this to a form service URL (e.g. Formspree) once the site is hosted.
+  var ENDPOINT = "";
+  var form = document.getElementById("enq"), thanks = document.getElementById("thanks");
+  function $(i){return document.getElementById(i)}
+  function bad(id, isBad){$(id).closest(".f").classList.toggle("bad", isBad); return isBad}
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var phone = $("phone").value.replace(/[\s()+-]/g,"");
+    var email = $("email").value.trim();
+    var errs = [
+      bad("name", !$("name").value.trim()),
+      bad("phone", !/^\d{8,14}$/.test(phone)),
+      bad("email", email && !/^\S+@\S+\.\S+$/.test(email)),
+      bad("course", !$("course").value)
+    ];
+    if (errs.some(Boolean)) return;
+    var lines = ["Name: "+$("name").value.trim(), "Phone: "+$("phone").value.trim()];
+    if (email) lines.push("Email: "+email);
+    if ($("qual").value) lines.push("Qualification: "+$("qual").value);
+    lines.push("Course: "+$("course").value);
+    if ($("batch").value) lines.push("Batch: "+$("batch").value);
+    if ($("msg").value.trim()) lines.push("Message: "+$("msg").value.trim());
+    var text = lines.join("\n");
+    $("tname").textContent = $("name").value.trim().split(" ")[0];
+    $("summary").textContent = text;
+    var done = function(sent){
+      $("tmsg").textContent = sent ? "We have received your enquiry and will call you soon."
+        : "Your details are ready below. Preview mode: nothing was sent, so copy them and share with the center.";
+      form.style.display = "none"; thanks.style.display = "block";
+    };
+    if (ENDPOINT) {
+      fetch(ENDPOINT,{method:"POST",headers:{"Accept":"application/json"},body:new FormData(form)})
+        .then(function(r){done(r.ok)}).catch(function(){done(false)});
+    } else done(false);
+  });
+  $("copy").addEventListener("click", function(){
+    try { navigator.clipboard.writeText($("summary").textContent).then(function(){$("copy").textContent="Copied!"}); } catch(e){}
+  });
+  $("again").addEventListener("click", function(){
+    form.reset(); form.style.display = ""; thanks.style.display = "none"; $("copy").textContent = "Copy details";
+  });
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
